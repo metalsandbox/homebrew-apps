@@ -1,6 +1,6 @@
 cask "offpdf" do
-  version "0.5.1"
-  sha256 "fd2f7b977a1a907aa5bf7401bba2d93d1b406348d714f3adea431a504eb1712f"
+  version "0.6.0"
+  sha256 "fab082fd9bc0f7324273b83dba1c7e1bc6a3b44b367186e33873d06960ff2f60"
 
   url "https://github.com/McanKul/offpdf/releases/download/v#{version}/OffPDF_#{version}_aarch64.dmg"
   name "OffPDF"
