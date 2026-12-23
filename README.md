@@ -1,6 +1,6 @@
 # metalsandbox/apps
 
-个人维护的开源 Homebrew Tap，提供 better-speedtest、Canon PRINT、OffPDF 与 Steam ARM64 bootstrapper。与各上游项目及 Homebrew 无隶属关系。Tap 源码使用 MIT 许可证，应用本身遵循各自许可。
+个人维护的源码公开 Homebrew Tap，提供 better-speedtest、Canon PRINT、OffPDF 与 Steam ARM64 bootstrapper。与各上游项目及 Homebrew 无隶属关系。Tap 原创源码使用 [MITNC-1.0（MIT + NO CLAUDE）](LICENSE) 许可证，应用本身及第三方代码遵循各自许可。
 
 ## Canon PRINT
 
